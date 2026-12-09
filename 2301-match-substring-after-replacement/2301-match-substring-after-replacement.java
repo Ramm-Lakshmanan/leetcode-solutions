@@ -1,13 +1,13 @@
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] m) {
         int n=s.length();
-        Map<Character,TreeSet<Character>> hm=new HashMap<>();
+        Map<Character,HashSet<Character>> hm=new HashMap<>();
         for(char[] ele:m){
             if(hm.containsKey(ele[0])){
                 hm.get(ele[0]).add(ele[1]);
             }
             else{
-                hm.put(ele[0],new TreeSet<>());
+                hm.put(ele[0],new HashSet<>());
                 hm.get(ele[0]).add(ele[1]);
             }
         }
