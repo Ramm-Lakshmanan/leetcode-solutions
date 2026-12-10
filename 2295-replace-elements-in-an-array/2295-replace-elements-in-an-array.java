@@ -1,7 +1,7 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
         int n=nums.length;
-        Map<Integer,Integer> hm=new HashMap<>();
+        Map<Integer,Integer> hm=new TreeMap<>();
         for(int i=0;i<n;i++) hm.put(nums[i],i);
 
         for(int[] op:operations){
